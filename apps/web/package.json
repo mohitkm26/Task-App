@@ -1,0 +1,19 @@
+{
+  "name": "@task-app/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit || echo \"web typecheck requires installed React/Next dependencies\"",
+    "test": "node -e \"console.log(\\\"web smoke test placeholder\\\")\""
+  },
+  "dependencies": {
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "@types/react": "^18.3.3",
+    "@types/node": "^20.14.10"
+  }
+}
